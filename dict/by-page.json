@@ -1,0 +1,50 @@
+{
+  "device-detail-page": {
+    "Memory": "内存"
+  },
+  "models": {
+    "Left": "剩余"
+  },
+  "provider-text": {
+    "Created": "已创建",
+    "Updated": "已更新",
+    "Checked": "已检查",
+    "Listing": "正在列出",
+    "Formatting": "正在格式化",
+    "Reset": "已重置",
+    "Suggested": "已建议"
+  },
+  "visual-row": {
+    "Created": "已创建",
+    "Updated": "已更新",
+    "Checked": "已检查",
+    "Listing": "正在列出",
+    "Formatting": "正在格式化",
+    "Reset": "已重置",
+    "Suggested": "已建议"
+  },
+  "automation-triggers": {
+    "Created": "已创建"
+  },
+  "appearance": {
+    "Input": "输入框"
+  },
+  "index": {
+    "Read": "已读"
+  },
+  "issues": {
+    "Read": "已读"
+  },
+  "filter-input": {
+    "Open": "开放"
+  },
+  "issue-labels": {
+    "Open": "开放"
+  },
+  "org.issue-states": {
+    "Open": "开放"
+  },
+  "org.usage": {
+    "Share": "占比"
+  }
+}

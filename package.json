@@ -1,0 +1,30 @@
+{
+  "name": "capy-zh-cn",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Capy 桌面版（macOS）简体中文补丁",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "bin": {
+    "capy-zh": "src/cli.ts"
+  },
+  "scripts": {
+    "launch": "node src/cli.ts launch",
+    "shortcut": "node src/cli.ts shortcut",
+    "extract": "node src/cli.ts extract",
+    "check": "node src/cli.ts check",
+    "status": "node src/cli.ts status",
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "acorn": "^8.19.2",
+    "acorn-walk": "^8.3.5",
+    "magic-string": "^1.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
