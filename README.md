@@ -6,6 +6,10 @@
 
 ## 效果
 
+设置页：
+
+![汉化后的设置页](docs/images/settings.png)
+
 登录页：
 
 ![汉化后的登录页](docs/images/sign-in.png)
